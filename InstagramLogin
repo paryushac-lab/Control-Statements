@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class InstagramLogin {
+
+    public static void main(String[] args) {
+
+        // Expected login credentia
+ls
+        String expectedUsername = "paryusha";
+        String expectedPassword = "admin123";
+
+        // Create Scanner object
+        Scanner sc = new Scanner(System.in);
+
+        // Take user input
+        System.out.print("Enter Username: ");
+        String username = sc.nextLine();
+
+        System.out.print("Enter Password: ");
+        String password = sc.nextLine();
+
+        // Validate credentials
+        if (username.equals(expectedUsername) && password.equals(expectedPassword)) {
+            System.out.println("Login Successful");
+        } else {
+            System.out.println("Invalid Credentials");
+        }
+
+        sc.close();
+    }
+}

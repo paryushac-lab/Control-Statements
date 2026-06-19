@@ -1,0 +1,22 @@
+public class PriceFilter {
+
+    public static void main(String[] args) {
+
+        // Array of product prices
+        int[] prices = {499, 999, 1200, 750, 1500, 899, 2000, 1000};
+
+        int i = 0;
+
+        System.out.println("Products with price less than or equal to ₹1000:");
+
+        // while loop to filter prices
+        while (i < prices.length) {
+
+            if (prices[i] <= 1000) {
+                System.out.println("₹" + prices[i]);
+            }
+
+            i++;
+        }
+    }
+}

@@ -1,0 +1,22 @@
+public class SpecialOfferEligibility {
+
+    public static void main(String[] args) {
+
+        // User details
+        String membershipType = "Prime";
+        int loyaltyPoints = 650;
+
+        // Nested if statement
+        if (membershipType.equals("Prime")) {
+
+            if (loyaltyPoints > 500) {
+                System.out.println("Eligible for Offer");
+            } else {
+                System.out.println("Not Eligible");
+            }
+
+        } else {
+            System.out.println("Not Eligible");
+        }
+    }
+}
